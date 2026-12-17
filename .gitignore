@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+.tts-cache
+functions/node_modules
+functions/lib
+firebase-debug.log
+firebase-debug.*.log
